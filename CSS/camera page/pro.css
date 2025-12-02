@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: rgb(130, 140, 148);
+}
+
+body{
+    background: url(image.png);
+    background-size: cover;
+}
+.btn_one{
+    font-size: 22px;
+    font-weight: bolder;
+    position: absolute;
+    top: 9px;
+}
+li{
+    list-style-type: none;
+}
+.sidebar_menu{
+    position: absolute;
+    left: -300px;
+    width: 170px;
+    background-color: rgba(15, 11, 11, 0.8);
+    box-shadow: 5px 5px 15px black;
+    border-radius: 5px;
+    /* margin-left: 10px; */
+    /* padding: 10px; */
+    height: 100vh; 
+
+}
+.sidebar_menu .logo{
+    position:absolute;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    /* top: 22px; */
+    left: 15px;
+    /* margin-left: 9px; */
+    /* border: 2px solid rgba(0, 0, 0, 0.5); */
+}
+.btn_two{
+    position: absolute;
+    left: 150px;
+    top: 8px;
+    
+}
+.menu {
+    position: absolute;
+    top: 80px;
+    
+    /* margin: 10px ;
+    padding: 10px; */
+}
+.menu li{
+    box-sizing:border-box;
+    width: 100%;
+    font-size: 18px;
+    margin-right: 15px;
+    padding:15px 22px ;
+}
+.menu li i{
+    margin-right:8px ;
+}
+
+.social_media ul{
+    position:absolute;
+    bottom: -15px;
+    left: 40px;
+    opacity: 0.5;
+}
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+    box-shadow: 5px 5px 7px rgb(194, 174, 174);;
+}
+/* .btn_one i:hover{
+
+} */
+#check:checked ~ .sidebar_menu{
+    left: 0;
+    transition: 0.5s;
+}
+#check:checked .btn_two{
+    display: none;
+}
+/* #check: ~ .sidebar_menu */

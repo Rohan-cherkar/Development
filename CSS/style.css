@@ -1,0 +1,37 @@
+*{
+    font-family:'Courier New';
+    
+}
+h1{ color:#f52926;
+}
+
+#login{
+    background-color: rgb(202, 255, 128);
+}
+
+#signup{
+    background-color: red;
+    color: white;
+}
+
+.upv{
+    background-color: rgb(83, 255, 83);
+    color: rgb(142, 142, 142);
+}
+button{
+    background: #c29797;
+    border: none;
+    border-radius: 5px;
+}
+
+p a{
+    text-decoration: none;
+}
+
+p+h3{
+    text-decoration: underline yellow;
+}
+
+div>input{
+    background-color: burlywood;
+}
